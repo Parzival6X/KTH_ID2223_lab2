@@ -1,6 +1,6 @@
-# ID2223 Lab 2: Fine-tuning LLM & Building a UI
+# Fine-tuning LLM & Building a UI
 
-This repository contains the source code for Lab 2 of the course ID2223 Scalable Machine Learning and Deep Learning. The project involves fine-tuning a Large Language Model (LLM) and deploying a serverless UI for inference.
+This repository contains the source code for Lab 2 of the course KTH ID2223 Scalable Machine Learning and Deep Learning. The project involves fine-tuning a Large Language Model (LLM) and deploying a serverless UI for inference.
 
 ## 🔗 Live Demo
 Check out the live inference app on Hugging Face Spaces:
