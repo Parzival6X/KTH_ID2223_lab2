@@ -54,3 +54,8 @@ This approach focuses on improving the quality and quantity of the data used to 
 2.  **Data Quality & Filtering**:
     - **Instruction Diversity**: Analyzing the dataset to ensure a balanced distribution of task types (e.g., creative writing, coding, logical reasoning). If the model fails at specific tasks (e.g., coding), we could curate a new dataset that oversamples those specific weak points.
     - **Data Cleaning**: Implementing a preprocessing step to remove low-quality, ambiguous, or extremely short prompts from the dataset before training to ensure the model learns from high-quality examples ("Garbage In, Garbage Out").# KTH_ID2223_lab2
+
+
+---
+
+✍️ *Author: Wenbo Xia (KTH ID2223 — Lab 2 Fine-tuning LLM & Building a UI, 2025)*
